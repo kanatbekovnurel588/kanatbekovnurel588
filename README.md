@@ -16,5 +16,5 @@
 ### 🛠 Мои навыки и инструменты (Tech Stack)
 
 <p align="left">
-  <img src="https://skillicons.dev" alt="My Skills" />
+  <img src="https://skillicons.dev" alt="python" />
 </p>
