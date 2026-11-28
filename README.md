@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi there, I'm Nurel! 👋</h1>
+  <p><b>Aspiring Full-Stack Developer & DevOps Enthusiast 🐧</b></p>
+</div>
 
-<!--
-**kanatbekovnurel588/kanatbekovnurel588** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🔭 Currently learning **Full-Stack Development & DevOps**
+- 💻 Working in **Arch Linux** (KDE Plasma)
+- 🌱 Exploring web apps, backend, servers, and automation
+- 📍 Based in **Bishkek, Kyrgyzstan**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev" alt="My Skills" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://vercel.app" height="165" />
+  <img src="https://vercel.app" height="165" />
+</p>
