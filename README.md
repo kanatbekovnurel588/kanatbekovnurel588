@@ -1,48 +1,31 @@
-<div align="center">
-  <h1>Hi there, I'm Nurel! 👋</h1>
-  <p><b>Full-Stack Developer & DevOps Enthusiast 🐧</b></p>
-</div>
+# Hi there, I'm Nurel! 👋
+**Full-Stack Developer & DevOps Enthusiast 🐧**
 
 ---
 
 ### 🚀 About Me
-- 🔭 Изучаю **Full-Stack разработку и DevOps**
-- 💻 Работаю в **Arch Linux** (KDE Plasma)
-- 🌱 Осваиваю веб-приложения, бэкенд, серверы и автоматизацию
-- 📍 Нахожусь в **Бишкеке, Кыргызстан**
+* 🔭 Изучаю **Full-Stack разработку и DevOps**
+* 💻 Работаю в **Arch Linux** (KDE Plasma)
+* 🌱 Осваиваю веб-приложения, бэкенд, серверы и автоматизацию
+* 📍 Нахожусь в **Бишкеке, Кыргызстан**
 
 ---
 
-### 🛠 Мои навыки и инструменты (Tech Stack)
+### 🛠 Мои навыки и инструменты
 
 **Languages:**
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![C++](https://shields.io)
 
 **Web & Data:**
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Streamlit](https://shields.io)
+![Pandas](https://shields.io)
 
 **OS & DevOps Tools:**
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
-
----
-
-### 📊 Статистика GitHub
-
-<p align="left">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
+![Arch Linux](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
