@@ -12,7 +12,7 @@ Beginner Developer | Learning Python, C++ & JavaScript | Linux enthusiast 🐧
 
 ## My GitHub
 
-[![kanatbekovnurel588's GitHub stats](https://gitshine.com/card/kanatbekovnurel588?theme=dark&layout=compact)](https://gitshine.com/stats/kanatbekovnurel588)
+![Nurel's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=transparent)
 
 [![kanatbekovnurel588's GitHub badges](https://gitshine.com/badges/kanatbekovnurel588?theme=dark)](https://gitshine.com/stats/kanatbekovnurel588#badges)
 
