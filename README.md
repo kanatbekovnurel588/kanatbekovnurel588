@@ -8,13 +8,41 @@
 ### 🚀 About Me
 - 🔭 Изучаю **Full-Stack разработку и DevOps**
 - 💻 Работаю в **Arch Linux** (KDE Plasma)
-- 🌱 Осваиваю веб-приложения, бэкенд и автоматизацию
+- 🌱 Осваиваю веб-приложения, бэкенд, серверы и автоматизацию
 - 📍 Нахожусь в **Бишкеке, Кыргызстан**
 
 ---
 
 ### 🛠 Мои навыки и инструменты (Tech Stack)
 
+**Languages:**
 <p align="left">
-  <img src="https://skillicons.dev" alt="python" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+**Web & Data:**
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+**OS & DevOps Tools:**
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
+### 📊 Статистика GitHub
+
+<p align="left">
+  <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
